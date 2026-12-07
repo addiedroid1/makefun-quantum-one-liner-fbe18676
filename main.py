@@ -3,7 +3,7 @@
 
 Writes exactly one line, spoken by a quantum computer, to
 /output/entry.txt. The line is 124 characters, inside the 280
-character gate.
+character gate. First person, one action, one quiet turn at the end.
 """
 
 import os
